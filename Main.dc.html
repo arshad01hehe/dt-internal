@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kettle and Leaf</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="b77dcddb-8265-4d2b-8bc0-d68db981fab3" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1E4D3B}
+a:hover{color:#14241D}
+a:focus-visible,button:focus-visible{outline:3px solid #1E4D3B;outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:#E0A867}
+button{font-family:inherit;cursor:pointer}
+</style>
+</helmet>
+
+<div style="background: #EEF1EA; color: #14241D; font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.55">
+
+<!-- NAV -->
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding: 20px clamp(20px, 5vw, 64px); max-width: 1152px; margin: 0 auto; box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="#1E4D3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26C6 14 13 6 27 5C27 19 20 26 6 26Z" fill="#E0A867"></path><path d="M6 26L19 13"></path></svg>
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">Kettle &amp; Leaf</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 16px; font-weight: 500">
+<a href="#shelf" style="padding: 12px 0; text-decoration: none; color: #14241D">This week</a>
+<a href="#guide" style="padding: 12px 0; text-decoration: none; color: #14241D">Brew guide</a>
+<a href="#visit" style="padding: 12px 0; text-decoration: none; color: #14241D">Visit</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div style="padding: 40px clamp(20px, 5vw, 64px) 88px; max-width: 1152px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 64px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #1E4D3B">Loose-leaf tea shop</div>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: clamp(46px, 6.4vw, 84px); line-height: 0.98; letter-spacing: -0.025em; text-wrap: balance">Every tea has its own minute.</h1>
+<p style="margin: 0; max-width: 520px; font-size: 19px; color: #3F4F47">Loose-leaf teas from Darjeeling, the Nilgiris, Assam and Fujian. Every tin is printed with the water temperature and steep time it likes best.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#shelf" style="display: inline-block; padding: 14px 24px; border-radius: 999px; background: #E0A867; color: #14241D; font-weight: 700; text-decoration: none">See this week's shelf</a>
+<a href="#guide" style="display: inline-block; padding: 12px 24px; border-radius: 999px; border: 2px solid #14241D; color: #14241D; font-weight: 700; text-decoration: none">Brew guide</a>
+</div>
+</div>
+
+<div class="dark" style="flex: 0 1 460px; min-width: 0; box-sizing: border-box; background: #14241D; color: #EEF1EA; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<svg viewBox="0 0 400 400" role="img" aria-label="{{dialLabel}}" style="display: block; width: 100%; max-width: 380px; height: auto; margin: 0 auto">
+<circle cx="200" cy="200" r="176" fill="none" stroke="#5E7A6B" stroke-width="12" stroke-dasharray="2 16.43" transform="rotate(-90 200 200)"></circle>
+<circle cx="200" cy="200" r="176" fill="none" stroke="#EEF1EA" stroke-width="22" stroke-dasharray="3 218.2" transform="rotate(-90 200 200)"></circle>
+<circle cx="200" cy="200" r="140" fill="none" stroke="#2B4538" stroke-width="10"></circle>
+<circle cx="200" cy="200" r="140" fill="none" stroke="#E0A867" stroke-width="10" stroke-linecap="round" stroke-dasharray="{{arcDash}}" transform="rotate(-90 200 200)"></circle>
+<g transform="rotate({{handAngle}} 200 200)">
+<line x1="200" y1="104" x2="200" y2="66" stroke="#EEF1EA" stroke-width="3" stroke-linecap="round"></line>
+<circle cx="200" cy="60" r="9" fill="#E0A867"></circle>
+</g>
+<text x="200" y="206" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="58" font-weight="500" fill="#EEF1EA">{{cur.tempLabel}}</text>
+<text x="200" y="246" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="26" fill="#E0A867">{{cur.timeLabel}}</text>
+<text x="200" y="152" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2" fill="#A9BDB1">STEEP DIAL</text>
+</svg>
+
+<div style="display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #A9BDB1">Tea</span>
+<span style="font-size: 18px; font-weight: 500">{{cur.name}}</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #A9BDB1">Leaf</span>
+<span style="font-size: 18px; font-weight: 500">{{cur.dose}} per 200 ml</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{pills}}" as="p" hint-placeholder-count="3">
+<sc-if value="{{p.selected}}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-pressed="true" onClick="{{p.pick}}" style="padding: 12px 18px; border-radius: 999px; border: 2px solid #E0A867; background: #E0A867; color: #14241D; font-size: 15px; font-weight: 700">{{p.label}}</button>
+</sc-if>
+<sc-if value="{{p.unselected}}" hint-placeholder-val="{{ true }}">
+<button type="button" aria-pressed="false" onClick="{{p.pick}}" style="padding: 12px 18px; border-radius: 999px; border: 2px solid #5E7A6B; background: transparent; color: #EEF1EA; font-size: 15px; font-weight: 500">{{p.label}}</button>
+</sc-if>
+</sc-for>
+</div>
+</div>
+</div>
+
+<!-- THIS WEEK -->
+<div id="shelf" style="padding: 0 clamp(20px, 5vw, 64px) 96px; max-width: 1152px; margin: 0 auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #1E4D3B">On the shelf this week</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance">Three teas worth the walk</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #F8F9F5; border: 1px solid #CBD3C6; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #E0A867; color: #14241D; padding: 14px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Liquor · copper</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #46564E">Nilgiris, Tamil Nadu</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1">Nilgiri Frost</h3>
+<p style="margin: 0; color: #3F4F47">Made from leaf picked after winter cold snaps. Clean and bright, with citrus peel up front and a honeyed finish.</p>
+<div style="margin-top: auto; padding-top: 16px; border-top: 1px solid #CBD3C6; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+<span>95°C · 2.5 g · 3:30</span>
+<span>₹[PRICE] / 50 g</span>
+</div>
+</div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #F8F9F5; border: 1px solid #CBD3C6; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #DCCB6A; color: #14241D; padding: 14px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Liquor · pale gold</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #46564E">Anxi, Fujian</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1">Tieguanyin</h3>
+<p style="margin: 0; color: #3F4F47">A rolled oolong that opens slowly over several infusions. Orchid and cream, then a lingering sweetness.</p>
+<div style="margin-top: auto; padding-top: 16px; border-top: 1px solid #CBD3C6; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+<span>95°C · 3 g · 3:00</span>
+<span>₹[PRICE] / 50 g</span>
+</div>
+</div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #F8F9F5; border: 1px solid #CBD3C6; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #E8B84A; color: #14241D; padding: 14px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Liquor · saffron gold</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #46564E">Kashmir-style blend</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1">Kahwa</h3>
+<p style="margin: 0; color: #3F4F47">Green tea with saffron, cardamom, cinnamon and slivered almonds. Warm and fragrant, good with a pinch of sugar.</p>
+<div style="margin-top: auto; padding-top: 16px; border-top: 1px solid #CBD3C6; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+<span>90°C · 3 g · 4:00</span>
+<span>₹[PRICE] / 50 g</span>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- BREW GUIDE -->
+<div id="guide" class="dark" style="background: #14241D; color: #EEF1EA">
+<div style="padding: 88px clamp(20px, 5vw, 64px); max-width: 1152px; margin: 0 auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #E0A867">Brew guide</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance">Start with the water</h2>
+<p style="margin: 0; color: #A9BDB1">Too hot and delicate leaf turns bitter. Too cool and a black tea stays thin. These are starting points for one 200 ml cup.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 190px; min-width: 0; box-sizing: border-box; background: #1C3329; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 600; font-size: 22px">Green</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 52px; font-weight: 500; color: #E0A867; line-height: 1.1">75°</span>
+<span style="color: #A9BDB1; font-size: 15px">2 g · 1 to 2 min</span>
+</div>
+<div style="flex: 1 1 190px; min-width: 0; box-sizing: border-box; background: #1C3329; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 600; font-size: 22px">White</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 52px; font-weight: 500; color: #E0A867; line-height: 1.1">80°</span>
+<span style="color: #A9BDB1; font-size: 15px">2.5 g · 4 min</span>
+</div>
+<div style="flex: 1 1 190px; min-width: 0; box-sizing: border-box; background: #1C3329; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 600; font-size: 22px">Oolong</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 52px; font-weight: 500; color: #E0A867; line-height: 1.1">95°</span>
+<span style="color: #A9BDB1; font-size: 15px">3 g · 3 min</span>
+</div>
+<div style="flex: 1 1 190px; min-width: 0; box-sizing: border-box; background: #1C3329; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 600; font-size: 22px">Black</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 52px; font-weight: 500; color: #E0A867; line-height: 1.1">95°</span>
+<span style="color: #A9BDB1; font-size: 15px">2.5 g · 3 to 4 min</span>
+</div>
+<div style="flex: 1 1 190px; min-width: 0; box-sizing: border-box; background: #1C3329; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 600; font-size: 22px">Herbal</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 52px; font-weight: 500; color: #E0A867; line-height: 1.1">100°</span>
+<span style="color: #A9BDB1; font-size: 15px">3 g · 5 to 7 min</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- VISIT -->
+<div id="visit" style="padding: 96px clamp(20px, 5vw, 64px); max-width: 1152px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #1E4D3B">Visit</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance">Taste before you buy</h2>
+<p style="margin: 0; max-width: 520px; color: #3F4F47">Every Saturday at 11:00 we set out a cupping table with six teas, hot water and a timer. Six seats, no booking needed. Come early to choose yours.</p>
+<p style="margin: 0; max-width: 520px; color: #3F4F47">Questions or a larger group? Write to [YOUR EMAIL] or call [YOUR PHONE].</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #F8F9F5; border: 1px solid #CBD3C6; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 600; font-size: 22px">Opening hours</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding-bottom: 14px; border-bottom: 1px solid #CBD3C6">
+<span>Monday</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px">Closed</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding-bottom: 14px; border-bottom: 1px solid #CBD3C6">
+<span>Tuesday to Friday</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px">10:00 – 20:00</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding-bottom: 14px; border-bottom: 1px solid #CBD3C6">
+<span>Saturday and Sunday</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px">9:00 – 21:00</span>
+</div>
+<div style="color: #3F4F47">[YOUR ADDRESS]</div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="padding: 32px clamp(20px, 5vw, 64px) 48px; max-width: 1152px; margin: 0 auto; box-sizing: border-box; border-top: 1px solid #CBD3C6; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 15px; color: #46564E">
+<span style="font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-weight: 700; color: #14241D">Kettle &amp; Leaf</span>
+<span>Loose-leaf tea, weighed and sealed to order.</span>
+<span>© 2026</span>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2740}}'>
+class Component extends DCLogic {
+renderVals() {
+const teas = [
+{ label: 'Darjeeling first flush', short: 'Darjeeling', temp: 85, dose: '2.5 g', secs: 180 },
+{ label: 'Sencha', short: 'Sencha', temp: 75, dose: '2 g', secs: 90 },
+{ label: 'Assam second flush', short: 'Assam', temp: 100, dose: '2.5 g', secs: 240 }
+];
+const sel = (this.state && this.state.sel) || 0;
+const fmt = (s) => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+const t = teas[sel];
+const frac = t.secs / 300;
+const circ = 2 * Math.PI * 140;
+return {
+cur: { name: t.label, dose: t.dose, tempLabel: t.temp + '°C', timeLabel: fmt(t.secs) },
+handAngle: (frac * 360).toFixed(1),
+arcDash: (frac * circ).toFixed(1) + ' ' + circ.toFixed(1),
+dialLabel: 'Steep dial for ' + t.label + ': ' + t.temp + ' degrees Celsius for ' + fmt(t.secs) + ' minutes',
+pills: teas.map((x, i) => ({
+label: x.short,
+selected: i === sel,
+unselected: i !== sel,
+pick: () => this.setState({ sel: i })
+}))
+};
+}
+}
+</script>
+</body>
+</html>
